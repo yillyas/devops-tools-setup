@@ -1,0 +1,5 @@
+aws_region        = "us-east-1"
+az                = "us-east-1a"
+ssh_allowed_cidrs = # Replace with your current /32 IP
+ami_id            = "ami-0xxxxxxxxxxxxxxxx"
+key_name          = "your-ec2-keypair-name"

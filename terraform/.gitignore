@@ -1,0 +1,9 @@
+# Terraform local state & caches
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+tfplan*
+backend.hcl
